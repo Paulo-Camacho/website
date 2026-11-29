@@ -6,6 +6,8 @@ body {
 }
 
 html {
+  background: #000;
+  color: #fff;
   font-size: clamp(100%, 0.8333vw, 150%);
   scrollbar-width: none;
 }
@@ -33,9 +35,6 @@ span {
   padding-right: 0.2rem;
 }
 
-.options{
-  text-align: center;
-}
 
 .love {
   text-align: center;
@@ -93,4 +92,13 @@ img {
   max-width: 100%;
   height: auto;
   margin-inline: auto;
+}
+
+::selection {
+  background: #6e5a1e;
+  color: #fff;
+}
+
+.options{
+  text-align: left;
 }
